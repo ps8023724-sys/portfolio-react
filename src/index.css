@@ -89,3 +89,5 @@ input,textarea{font:inherit;padding:.5rem;border:var(--line);border-radius:8px;b
 .bar i.on{background:var(--pink2)}
 @media(max-width:600px){.skills li{grid-template-columns:6.5rem 1fr}}
 @media(prefers-reduced-motion:reduce){.caret{animation:none}.card{transition:none}}
+.err{color:#b3261e}
+.btn:disabled{opacity:.6;cursor:wait}

@@ -17,7 +17,9 @@ export default function ProjectDetail() {
       <p><small>{project.week}</small></p>
       <p>{project.details}</p>
       <ul className="tags">{project.tech.map((t) => <li key={t}>{t}</li>)}</ul>
-      <a className="btn" href={project.link} target="_blank" rel="noreferrer">Open live project ↗</a>
+      <a className="btn" href={project.link} target="_blank" rel="noreferrer">
+        {project.link.includes('github.com') ? 'View code on GitHub ↗' : 'Open live project ↗'}
+      </a>
     </Window>
   );
 }
